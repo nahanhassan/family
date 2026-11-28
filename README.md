@@ -1,0 +1,2 @@
+# Royal Tic-Tac-Toe
+Run `npm install` then `npm run dev`. Deploy to Vercel using Vite preset, `npm run build`, output `dist`. No environment variables. Open Settings and upload the two portraits from the separate avatar archive; these are saved locally in the browser, not sent to a server. Install via browser Add to Home Screen after deployment. Offline support after service worker caches the app. Scores are shared between game modes. Computer plays as Umair's avatar. No dependency installation or browser testing was performed in the creation environment.
